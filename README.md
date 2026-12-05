@@ -13,12 +13,12 @@
 - 🎓 **3rd-year Software Engineering student** at the **University of Oviedo** (Spain)
 - 🌐 Into **full-stack web**, **AI & LLM tools** and **developer tools**
 - 🌱 Learning **TypeScript, React, Node.js** and backend & databases
-- ⚡ Building **Sift** — launching soon
+- ⚡ Built **[Sift](https://github.com/dariodmr14/sift)**: a semantic desktop launcher for Windows (v1.0 out now)
 - 🤝 Open to **internships, open source** and side projects
 
 <br/>
 
-## ⚡ Sift
+## ⚡ Sift · v1.0
 
 <p align="center">
   <img src="./sift.svg" width="85%" alt="Sift demo: typing databases opens notes, folders, links and apps"/>
@@ -32,7 +32,11 @@
 - 🚀 **Open a whole topic at once** — type *"databases"* and get your notes, folders, links and apps
 - ⌨️ **Keyboard-first** — one shortcut, no clicking around
 
-<p align="center"><i>⭐ Follow me to catch the release.</i></p>
+<p align="center">
+  <a href="https://github.com/dariodmr14/sift"><img src="./btn-repo.svg" height="46" alt="View on GitHub"/></a>
+  &nbsp;
+  <a href="https://github.com/dariodmr14/sift/releases/latest"><img src="./btn-download.svg" height="46" alt="Download v1.0"/></a>
+</p>
 
 <br/>
 
@@ -47,16 +51,7 @@
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=dariodmr14&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&custom_title=GitHub%20Stats&bg_color=0d1f3c&title_color=d4a24c&icon_color=d4a24c&text_color=dbe4f0&ring_color=d4a24c"/>
   <img height="180" src="https://streak-stats.demolab.com?user=dariodmr14&hide_border=true&background=0d1f3c&ring=d4a24c&fire=d4a24c&currStreakLabel=d4a24c&sideLabels=dbe4f0&currStreakNum=ffffff&sideNums=ffffff&dates=8fa6c8&stroke=24406b"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dariodmr14&bg_color=0d1f3c&color=dbe4f0&line=d4a24c&point=ffffff&area=true&area_color=1f4f99&hide_border=true&title_color=d4a24c"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dariodmr14&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=6"/>
 </p>
 
 <p align="center">
